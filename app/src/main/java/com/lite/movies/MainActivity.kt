@@ -14,7 +14,7 @@ import java.net.URL
 class MainActivity : Activity() {
 
     // TODO: nijer GitHub raw link ekhane boshao. Format: [{"title":"Name","url":"https://..."}]
-    private val listUrl = "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/movies.json"
+    private val listUrl = "https://raw.githubusercontent.com/asabirsarker12777-ai/LiteMovies/main/movies.json"
 
     private val titles = ArrayList<String>()
     private val urls = ArrayList<String>()
